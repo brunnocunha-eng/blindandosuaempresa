@@ -479,6 +479,79 @@ body:has(.gmlp){background:#1B0000}
 @media (prefers-reduced-motion:reduce){.gmlp .btn{animation:none!important}}
 
 </style>
+<!-- LP Como Blindar sua Empresa em 2027 · estilos do checkout (seção Ingresso). Depende do bloco gmlp-css acima. -->
+<style id="gmlp-checkout-css">
+.gmlp [hidden]{display:none!important}
+.gmlp form.ck{gap:6px}
+.gmlp .ck-fs{border:0;margin:0 0 6px;padding:0;min-width:0;display:flex;flex-direction:column;gap:6px}
+.gmlp .ck-leg{display:flex;align-items:center;gap:10px;padding:0;margin:18px 0 4px;color:#fff;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.gmlp .ck-leg span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold-grad);color:#2A0505;font-size:12.5px;font-weight:800}
+.gmlp .ck-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gmlp .ck-col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.gmlp .ck-hint{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.gmlp .ck-hint.ok{color:#9BE3B0}
+.gmlp .ck-hint.err,.gmlp .ck-err{color:#FF9A8A}
+.gmlp .ck-err{display:block;font-size:12.5px;line-height:1.4;margin-top:2px}
+.gmlp form .fld[aria-invalid="true"]{border-color:#FF6A5A!important;background:rgba(255,80,60,.07)!important}
+.gmlp .ck-coupon{display:flex;gap:10px}
+.gmlp .ck-coupon .fld{text-transform:uppercase}
+.gmlp form .ck-coupon .fld::placeholder{text-transform:none}
+/* card de preço acompanha o formulário em vez de esticar */
+.gmlp .s-ing .grid{align-items:start}
+@media (min-width:921px){.gmlp .s-ing .price-card{position:sticky;top:100px}}
+.gmlp .ck-coupon .fld:disabled{opacity:.75;cursor:not-allowed}
+.gmlp .ck-mini,.gmlp .ck-mini:is(:hover,:focus,:active){flex:0 0 auto;font:inherit;font-size:14px!important;font-weight:700;color:#F3D9A4;background:rgba(214,157,79,.08);border:1px solid rgba(214,157,79,.6);border-radius:10px;padding:0 18px;cursor:pointer;line-height:1;min-height:0;box-shadow:none;text-transform:none;transition:background .2s,color .2s}
+.gmlp .ck-mini:hover{background:rgba(214,157,79,.18);color:#fff}
+.gmlp .ck-mini:disabled{opacity:.45;cursor:not-allowed}
+.gmlp .ck-mini.rm{color:#FFB4A8;border-color:rgba(255,120,100,.5);background:rgba(255,80,60,.06)}
+.gmlp .ck-pay{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:4px}
+.gmlp label.ck-opt{display:block;position:relative;margin:0;cursor:pointer;letter-spacing:normal;text-transform:none;color:inherit;font-size:inherit}
+.gmlp .ck-opt input{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;padding:0!important;margin:0!important;border:0!important;pointer-events:none}
+.gmlp .ck-opt-b{display:flex;align-items:center;gap:12px;height:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#EADCD7;transition:border-color .2s,background .2s,box-shadow .2s}
+.gmlp .ck-opt-b svg{flex:0 0 22px;width:22px;height:22px;color:var(--gold)}
+.gmlp .ck-opt-t{display:flex;flex-direction:column;font-weight:700;font-size:15px;color:#fff;line-height:1.25}
+.gmlp .ck-opt-t small{font-weight:500;font-size:12.5px;color:var(--muted);margin-top:2px}
+.gmlp .ck-opt:hover .ck-opt-b{border-color:rgba(214,157,79,.5)}
+.gmlp .ck-opt input:checked + .ck-opt-b{border-color:#E9B565;background:linear-gradient(150deg,rgba(122,0,16,.75),rgba(38,0,3,.85));box-shadow:0 0 0 1px rgba(233,181,101,.25),0 0 18px rgba(240,170,70,.25)}
+.gmlp .ck-opt input:checked + .ck-opt-b .ck-opt-t small{color:#F3D9A4}
+.gmlp .ck-opt input:focus-visible + .ck-opt-b{outline:2px solid #FFD58C;outline-offset:3px}
+.gmlp .ck-info{font-size:14px;line-height:1.5;color:#EADCD7;background:rgba(214,157,79,.07);border:1px solid rgba(214,157,79,.25);border-radius:12px;padding:12px 14px}
+.gmlp .ck-sum{margin-top:14px;padding:16px 18px;border-radius:14px;border:1px solid rgba(214,157,79,.35);background:linear-gradient(150deg,rgba(122,0,16,.35),rgba(20,0,2,.6))}
+.gmlp .ck-sum-row{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#EADCD7;padding:3px 0}
+.gmlp .ck-sum-disc span:last-child{color:#9BE3B0;font-weight:700}
+.gmlp .ck-sum-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid rgba(255,255,255,.12);margin-top:8px;padding-top:10px;color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.gmlp .ck-sum-v{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.gmlp .ck-sum-v s{color:var(--muted);font-weight:500;font-size:14px;letter-spacing:0;text-transform:none}
+.gmlp .ck-sum-v b{font-size:28px;font-style:italic;letter-spacing:0;text-transform:none}
+.gmlp .ck-sum .ck-hint{margin-top:4px;text-align:right}
+.gmlp .ck-alert{margin-top:10px;padding:12px 14px;border-radius:12px;font-size:14.5px;line-height:1.45;color:#FFD9D2;background:rgba(255,60,40,.1);border:1px solid rgba(255,110,90,.45)}
+.gmlp .ck-alert.info{color:#F3D9A4;background:rgba(214,157,79,.08);border-color:rgba(214,157,79,.4)}
+.gmlp .ck-closed{padding:14px 16px;border-radius:12px;background:rgba(214,157,79,.1);border:1px solid rgba(214,157,79,.45);color:#F3D9A4;font-weight:700}
+.gmlp form.ck .btn[disabled]{opacity:.55;cursor:not-allowed;transform:none;animation:none}
+.gmlp form.ck .btn.loading .btn-i{animation:ck-spin 1s linear infinite}
+.gmlp .ck-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.gmlp .ck-trust > span{display:inline-flex;align-items:center;gap:6px}
+.gmlp .ck-trust svg{width:15px;height:15px;color:var(--gold)}
+.gmlp form.ck .note{font-size:12px;line-height:1.45;margin-top:10px}
+.gmlp form.ck fieldset[disabled]{opacity:.5}
+/* Painel de status do pedido (volta do pagamento) */
+.gmlp .ck-status{background:linear-gradient(180deg,rgba(40,0,4,.92),rgba(18,0,1,.95));border:1px solid rgba(214,157,79,.4);border-radius:20px;padding:34px;display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 90px rgba(0,0,0,.5);outline:none}
+.gmlp .ck-status .ck-ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(214,157,79,.12);border:1px solid rgba(214,157,79,.45);color:#F3D9A4}
+.gmlp .ck-status .ck-ic svg{width:30px;height:30px}
+.gmlp .ck-status .ck-ic.ok{background:var(--gold-grad);color:#2A0505;border:0;box-shadow:0 0 30px rgba(240,170,70,.45)}
+.gmlp .ck-status .ck-ic.spin svg{animation:ck-spin 1.2s linear infinite}
+.gmlp .ck-status h3{margin:0;color:#fff;font-weight:800;text-transform:uppercase;font-size:24px;line-height:1.15}
+.gmlp .ck-status p{margin:0;font-size:16px;color:#EADCD7}
+.gmlp .ck-status .ck-meta{font-size:13px;color:var(--muted)}
+.gmlp .ck-tickets{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.gmlp .ck-tickets li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1px dashed rgba(214,157,79,.55);background:rgba(214,157,79,.06);font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.gmlp .ck-tickets code{font-family:ui-monospace,Menlo,Consolas,monospace!important;font-size:16px;letter-spacing:.08em;color:#F3D9A4;text-transform:none}
+.gmlp .ck-status .ck-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.gmlp .ck-status a.tlink{align-self:flex-start}
+@keyframes ck-spin{to{transform:rotate(360deg)}}
+@media (max-width:560px){.gmlp .ck-row,.gmlp .ck-pay{grid-template-columns:1fr}.gmlp .ck-status{padding:26px}.gmlp .ck-sum-v b{font-size:24px}}
+@media (prefers-reduced-motion:reduce){.gmlp .ck-status .ck-ic.spin svg,.gmlp form.ck .btn.loading .btn-i{animation:none!important}}
+</style>
 </head>
 <body>
 <div class="gmlp">
@@ -756,23 +829,57 @@ body:has(.gmlp){background:#1B0000}
 </div>
 <p class="foot-note">Cada participante precisa do seu ingresso. Leve seu sócio ou gestor: blindar a empresa é uma decisão da liderança inteira.</p>
 </div>
-<form onsubmit="return false">
+<form class="ck" data-gm-checkout="" data-api="" novalidate="">
 <h3>Reserve seu lugar</h3>
-<p class="desc">Preencha seus dados. Pagamento na próxima etapa.</p>
+<p class="desc">Preencha seus dados e escolha como pagar. Você conclui o pagamento no ambiente seguro do Asaas.</p>
 <input data-qty-input="" name="quantidade" type="hidden" value="1"/>
-<label for="f-nome">Nome completo</label>
-<input class="fld" id="f-nome" placeholder="Seu nome" type="text"/>
-<label for="f-email">E-mail</label>
-<input class="fld" id="f-email" placeholder="voce@empresa.com.br" type="email"/>
-<label for="f-whats">WhatsApp</label>
-<input class="fld" id="f-whats" placeholder="(86) 90000-0000" type="tel"/>
-<label for="f-empresa">Empresa</label>
-<input class="fld" id="f-empresa" placeholder="Nome da empresa" type="text"/>
+<div class="ck-closed" data-ck-closed="" hidden=""></div>
+<fieldset class="ck-fs" data-ck-fields="">
+<legend class="ck-leg"><span>1</span>Seus dados</legend>
+<label for="f-nome">Nome completo *</label>
+<input autocomplete="name" class="fld" id="f-nome" name="name" placeholder="Seu nome completo" required="" type="text"/>
+<label for="f-email">E-mail *</label>
+<input autocomplete="email" class="fld" id="f-email" inputmode="email" name="email" placeholder="voce@empresa.com.br" required="" type="email"/>
+<div class="ck-row">
+<div class="ck-col"><label for="f-cpf">CPF *</label><input aria-describedby="f-cpf-hint" autocomplete="off" class="fld" id="f-cpf" inputmode="numeric" maxlength="14" name="cpf" placeholder="000.000.000-00" required="" type="text"/><small class="ck-hint" id="f-cpf-hint">Necessário para emitir a cobrança.</small></div>
+<div class="ck-col"><label for="f-whats">WhatsApp *</label><input autocomplete="tel-national" class="fld" id="f-whats" inputmode="tel" maxlength="16" name="phone" placeholder="(86) 90000-0000" required="" type="tel"/></div>
+</div>
+<div class="ck-row">
+<div class="ck-col"><label for="f-empresa">Empresa</label><input autocomplete="organization" class="fld" id="f-empresa" name="company" placeholder="Nome da empresa" type="text"/></div>
+<div class="ck-col"><label for="f-cargo">Cargo</label><input autocomplete="organization-title" class="fld" id="f-cargo" name="role" placeholder="Seu cargo" type="text"/></div>
+</div>
 <label for="f-fat">Faturamento anual da empresa</label>
-<select class="fld" id="f-fat"><option>Selecione</option><option>Até R$ 6 milhões</option><option>De R$ 6 a 15 milhões</option><option>De R$ 15 a 30 milhões</option><option>Acima de R$ 30 milhões</option></select>
-<button class="btn full" data-cta="" type="button"><span class="btn-t">Garantir minha vaga por R$ 197,00</span><span class="btn-i"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M22.4 1.6 1.7 10.1c-.8.3-.8 1.5.1 1.8l6.1 2.1L22.4 1.6z" fill="currentColor"></path><path d="M22.4 1.6 9.1 14.9l2.3 6.9c.3.9 1.5 1 1.9.1L22.4 1.6z" fill="currentColor" opacity=".78"></path><path d="m7.9 14 1.2 6.2 1.5-3.8L9.1 14.9z" fill="currentColor" opacity=".5"></path></svg></span></button>
-<div class="note">Ingresso individual. Pagamento na próxima etapa.</div>
+<select class="fld" id="f-fat" name="revenue"><option value="">Selecione</option><option>Até R$ 6 milhões</option><option>De R$ 6 a 15 milhões</option><option>De R$ 15 a 30 milhões</option><option>Acima de R$ 30 milhões</option></select>
+</fieldset>
+<fieldset class="ck-fs">
+<legend class="ck-leg"><span>2</span>Cupom de desconto</legend>
+<div class="ck-coupon"><input aria-describedby="f-cupom-msg" autocomplete="off" class="fld" id="f-cupom" maxlength="50" name="couponCode" placeholder="Código do cupom" type="text"/><button class="ck-mini" data-ck-coupon="" type="button">Aplicar</button></div>
+<small class="ck-hint" data-ck-coupon-msg="" id="f-cupom-msg">É permitido usar apenas um cupom por pedido.</small>
+</fieldset>
+<fieldset class="ck-fs">
+<legend class="ck-leg"><span>3</span>Forma de pagamento</legend>
+<div class="ck-pay">
+<label class="ck-opt"><input checked="" name="paymentMethod" type="radio" value="CREDIT_CARD"/><span class="ck-opt-b"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="5"></rect><path d="M2 10h20M6 15h4"></path></svg><span class="ck-opt-t">Cartão de crédito<small data-ck-card-sub="">até 3x sem juros</small></span></span></label>
+<label class="ck-opt"><input name="paymentMethod" type="radio" value="PIX"/><span class="ck-opt-b"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z"></path><path d="M8 12l4-4 4 4-4 4z"></path></svg><span class="ck-opt-t">PIX<small>confirmação na hora</small></span></span></label>
+</div>
+<div data-ck-card="">
+<label for="f-parcelas">Parcelas</label>
+<select class="fld" id="f-parcelas" name="installments"><option value="1">1x sem juros</option></select>
+</div>
+<div class="ck-info" data-ck-pix="" hidden="">Ao continuar, o QR Code do PIX aparece na página segura do Asaas. A inscrição é confirmada automaticamente assim que o pagamento cair.</div>
+</fieldset>
+<div aria-live="polite" class="ck-sum">
+<div class="ck-sum-row"><span data-ck-sum-label="">1 × Ingresso individual</span><span data-ck-sum-sub="">R$ 197,00</span></div>
+<div class="ck-sum-row ck-sum-disc" data-ck-sum-disc-row="" hidden=""><span data-ck-sum-disc-label="">Cupom</span><span data-ck-sum-disc="">− R$ 0,00</span></div>
+<div class="ck-sum-total"><span>Total</span><span class="ck-sum-v"><s data-ck-sum-old="" hidden=""></s><b class="gold" data-ck-sum-total="">R$ 197,00</b></span></div>
+<small class="ck-hint" data-ck-sum-inst=""></small>
+</div>
+<div class="ck-alert" data-ck-alert="" hidden="" role="alert"></div>
+<button class="btn full" data-ck-submit="" type="submit"><span class="btn-t">Ir para o pagamento</span><span class="btn-i"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M22.4 1.6 1.7 10.1c-.8.3-.8 1.5.1 1.8l6.1 2.1L22.4 1.6z" fill="currentColor"></path><path d="M22.4 1.6 9.1 14.9l2.3 6.9c.3.9 1.5 1 1.9.1L22.4 1.6z" fill="currentColor" opacity=".78"></path><path d="m7.9 14 1.2 6.2 1.5-3.8L9.1 14.9z" fill="currentColor" opacity=".5"></path></svg></span></button>
+<div class="ck-trust"><span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="5"></rect><path d="M2 10h20"></path></svg><span data-ck-trust-card="">Cartão até 3x sem juros</span></span><span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z"></path></svg>PIX</span><span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.6 8 9.9 4.6-1.3 8-4.9 8-9.9V6z"></path><path d="m9 12 2 2 4-4"></path></svg>Pagamento seguro</span></div>
+<div class="note">Ao continuar, você concorda em receber contato da Gomes de Matos sobre este evento. Seus dados são usados apenas para a sua inscrição.</div>
 </form>
+<div aria-live="polite" class="ck-status" data-ck-status="" hidden="" tabindex="-1"></div>
 </div>
 </div>
 </section>
@@ -803,7 +910,7 @@ body:has(.gmlp){background:#1B0000}
 
 (function(){
   function init(){
-    var PRICE=197, MAX=20;
+    var PRICE=197, MAX=20, bound=false;
     var root=document;
     var qty=parseInt((root.querySelector('.gmlp [data-qty]')||{}).textContent,10)||1;
     var fmt=function(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});};
@@ -812,12 +919,16 @@ body:has(.gmlp){background:#1B0000}
       root.querySelectorAll('.gmlp [data-total]').forEach(function(t){t.textContent=fmt(PRICE*qty);});
       root.querySelectorAll('.gmlp [data-qty-input]').forEach(function(i){i.value=qty;});
       root.querySelectorAll('.gmlp [data-cta]').forEach(function(c){(c.querySelector('.btn-t')||c).textContent=(qty===1?'Garantir minha vaga por ':'Garantir '+qty+' vagas por ')+fmt(PRICE*qty);});
+      try{document.dispatchEvent(new CustomEvent('gmlp:qty',{detail:{qty:qty}}));}catch(e){}
     }
     root.querySelectorAll('.gmlp [data-stepper]').forEach(function(s){
       if(s.dataset.gmBound) return; s.dataset.gmBound='1';
       s.querySelector('[data-dec]').addEventListener('click',function(){qty=Math.max(1,qty-1);render();});
       s.querySelector('[data-inc]').addEventListener('click',function(){qty=Math.min(MAX,qty+1);render();});
+      bound=true;
     });
+    /* ponte com o checkout: lê a quantidade e recebe preço/limite configurados no WordPress */
+    if(bound||!window.gmlpQty){ window.gmlpQty={get:function(){return qty;},limits:function(price,max){if(price>0)PRICE=price;if(max>0)MAX=max;if(qty>MAX)qty=MAX;render();}}; }
     render();
     root.querySelectorAll('.gmlp header').forEach(function(h){
       var b=h.querySelector('.burger'); if(!b||b.dataset.gmBound) return; b.dataset.gmBound='1';
@@ -880,6 +991,296 @@ body:has(.gmlp){background:#1B0000}
   }
   if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}
   if(window.jQuery){jQuery(window).on('elementor/frontend/init',function(){ if(window.elementorFrontend&&elementorFrontend.hooks){elementorFrontend.hooks.addAction('frontend/element_ready/html.default',init);} });}
+})();
+</script>
+<!-- LP Como Blindar sua Empresa em 2027 · checkout (Asaas via plugin GM Checkout no WordPress). -->
+<script id="gmlp-checkout-js">
+/*
+ * Mesmo modelo do checkout do Fórum Novo Mercado:
+ * dados do comprador (CPF validado) → cupom (um por pedido) → quantidade → cartão (até 3x sem juros) ou PIX
+ * → resumo → cobrança criada no servidor → pagamento no Asaas → volta para esta página com o status do pedido.
+ * Captura o lead 3 s depois que o e-mail é digitado e envia eventos ao dataLayer (GTM / Meta Pixel).
+ */
+(function(){
+  'use strict';
+  var MIN_CHARGE=500, MIN_INST=500;
+
+  function brl(c){ return (c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}); }
+  function digits(v){ return String(v||'').replace(/\D/g,''); }
+  function fmtCpf(v){ var d=digits(v).slice(0,11);
+    if(d.length>9) return d.slice(0,3)+'.'+d.slice(3,6)+'.'+d.slice(6,9)+'-'+d.slice(9);
+    if(d.length>6) return d.slice(0,3)+'.'+d.slice(3,6)+'.'+d.slice(6);
+    if(d.length>3) return d.slice(0,3)+'.'+d.slice(3);
+    return d; }
+  function validCpf(v){ var c=digits(v); if(c.length!==11||/^(\d)\1{10}$/.test(c)) return false;
+    for(var t=9;t<11;t++){ var s=0; for(var i=0;i<t;i++) s+=(+c[i])*((t+1)-i); if(((10*s)%11)%10!==+c[t]) return false; }
+    return true; }
+  function fmtPhone(v){ var d=digits(v); if(d.length>11&&d.slice(0,2)==='55') d=d.slice(2); d=d.slice(0,11);
+    if(d.length>10) return '('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7);
+    if(d.length>6) return '('+d.slice(0,2)+') '+d.slice(2,6)+'-'+d.slice(6);
+    if(d.length>2) return '('+d.slice(0,2)+') '+d.slice(2);
+    return d; }
+  function validPhone(v){ var d=digits(v); if(d.length>11&&d.slice(0,2)==='55') d=d.slice(2); return /^[1-9]{2}\d{8,9}$/.test(d); }
+  function validEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(v||'').trim()); }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function push(event,data){ try{ window.dataLayer=window.dataLayer||[]; var o={event:event}; for(var k in data) o[k]=data[k]; window.dataLayer.push(o); }catch(e){} }
+  function qs(){ return new URLSearchParams(window.location.search); }
+  function store(k,v){ try{ if(v===undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k,v); }catch(e){ return null; } }
+
+  /* UTMs: guardadas na sessão para sobreviver à navegação dentro da LP */
+  function utms(){ var p=qs(), out={}; ['utm_source','utm_medium','utm_campaign'].forEach(function(k){ var v=p.get(k)||store('gmck_'+k); if(v){ out[k]=v.slice(0,100); store('gmck_'+k,out[k]); } });
+    return {utmSource:out.utm_source||'',utmMedium:out.utm_medium||'',utmCampaign:out.utm_campaign||''}; }
+
+  function apiBase(form){
+    var a=form.getAttribute('data-api'); if(a) return a.replace(/\/$/,'');
+    var l=document.querySelector('link[rel="https://api.w.org/"]');
+    if(l&&l.href) return l.href.replace(/\/$/,'')+'/gm-checkout/v1';
+    return window.location.origin+'/wp-json/gm-checkout/v1';
+  }
+  function api(base,path,opts){
+    opts=opts||{}; var url=base+path;
+    if(opts.query){ var q=Object.keys(opts.query).map(function(k){return encodeURIComponent(k)+'='+encodeURIComponent(opts.query[k]);}).join('&'); url+=(url.indexOf('?')>-1?'&':'?')+q; }
+    var init={method:opts.method||'GET',headers:{'Accept':'application/json'},credentials:'same-origin',cache:'no-store'};
+    if(opts.body){ init.headers['Content-Type']='application/json'; init.body=JSON.stringify(opts.body); }
+    return fetch(url,init).then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ if(!r.ok){ var e=new Error(j&&j.message||'Erro '+r.status); e.status=r.status; e.field=j&&j.data&&j.data.field; throw e; } return j; }); });
+  }
+
+  function init(){
+    document.querySelectorAll('.gmlp form[data-gm-checkout]').forEach(function(form){
+      if(form.dataset.ckBound) return; form.dataset.ckBound='1';
+      setup(form);
+    });
+  }
+
+  function setup(form){
+    var base=apiBase(form);
+    var $=function(s){return form.querySelector(s);};
+    var section=form.closest('section')||document;
+    var statusEl=section.querySelector('[data-ck-status]');
+    var f={name:$('#f-nome'),email:$('#f-email'),cpf:$('#f-cpf'),phone:$('#f-whats'),company:$('#f-empresa'),role:$('#f-cargo'),revenue:$('#f-fat'),coupon:$('#f-cupom'),inst:$('#f-parcelas')};
+    var ui={closed:$('[data-ck-closed]'),fields:form.querySelectorAll('fieldset'),couponBtn:$('[data-ck-coupon]'),couponMsg:$('[data-ck-coupon-msg]'),card:$('[data-ck-card]'),pix:$('[data-ck-pix]'),
+      sumLabel:$('[data-ck-sum-label]'),sumSub:$('[data-ck-sum-sub]'),discRow:$('[data-ck-sum-disc-row]'),discLabel:$('[data-ck-sum-disc-label]'),disc:$('[data-ck-sum-disc]'),old:$('[data-ck-sum-old]'),total:$('[data-ck-sum-total]'),instHint:$('[data-ck-sum-inst]'),
+      alert:$('[data-ck-alert]'),submit:$('[data-ck-submit]'),cardSub:$('[data-ck-card-sub]'),trustCard:$('[data-ck-trust-card]'),cpfHint:$('#f-cpf-hint')};
+    var st={cfg:null,qty:1,coupon:null,method:'CREDIT_CARD',inst:1,busy:false,started:false};
+
+    function readQty(){ if(window.gmlpQty&&window.gmlpQty.get) return window.gmlpQty.get(); var h=$('[data-qty-input]'); return Math.max(1,parseInt(h&&h.value,10)||1); }
+
+    /* ── Cálculo (o servidor recalcula tudo; aqui é só exibição) ── */
+    function calc(){
+      var unit=st.cfg?st.cfg.priceCents:0, qty=st.qty, ud=0;
+      if(st.coupon){ ud=st.coupon.discountType==='percentage'?Math.round(unit*Math.min(100,st.coupon.discountValue)/100):st.coupon.discountValue; ud=Math.max(0,Math.min(unit,ud)); }
+      var sub=unit*qty, total=Math.max(0,sub-ud*qty), minApplied=false; if(total>0&&total<MIN_CHARGE){ total=MIN_CHARGE; minApplied=true; }
+      var maxI=st.cfg?st.cfg.maxInstallments:1, opts=[];
+      for(var n=1;n<=maxI;n++){ if(n>1&&Math.floor(total/n)<MIN_INST) break; opts.push({n:n,v:Math.round(total/n)}); }
+      return {unit:unit,qty:qty,sub:sub,disc:sub-total,total:total,free:total===0&&!!st.cfg,opts:opts,minApplied:minApplied};
+    }
+
+    function render(){
+      var c=calc();
+      ui.sumLabel.textContent=c.qty+' × '+(st.cfg?st.cfg.ticketLabel:'Ingresso individual');
+      ui.sumSub.textContent=brl(c.sub);
+      ui.discRow.hidden=!(c.disc>0);
+      if(st.coupon){ ui.discLabel.textContent='Cupom '+st.coupon.code; }
+      ui.disc.textContent='− '+brl(c.disc);
+      ui.old.hidden=!(c.disc>0); ui.old.textContent=brl(c.sub);
+      ui.total.textContent=c.free?'Cortesia':brl(c.total);
+      // Parcelas
+      if(st.inst>c.opts.length) st.inst=c.opts.length||1;
+      var html=c.opts.map(function(o){ return '<option value="'+o.n+'"'+(o.n===st.inst?' selected':'')+'>'+(o.n===1?'À vista · '+brl(o.v):o.n+'x de '+brl(o.v)+' sem juros')+'</option>'; }).join('');
+      if(f.inst.innerHTML!==html) f.inst.innerHTML=html;
+      var maxI=c.opts.length, txt=maxI>1?'até '+maxI+'x sem juros':'à vista';
+      ui.cardSub.textContent=txt; ui.trustCard.textContent=maxI>1?'Cartão até '+maxI+'x sem juros':'Cartão de crédito';
+      var payFs=ui.card.closest('fieldset'); if(payFs) payFs.hidden=c.free;
+      ui.card.hidden=st.method!=='CREDIT_CARD'; ui.pix.hidden=st.method!=='PIX';
+      ui.instHint.textContent=c.free?'Cupom de cortesia: nenhuma cobrança será gerada.':(st.method==='PIX'?'Pagamento via PIX':(st.inst>1?st.inst+'x de '+brl(Math.round(c.total/st.inst))+' sem juros no cartão':'À vista no cartão'));
+      if(c.minApplied) ui.instHint.textContent+=' · valor mínimo de cobrança (R$ 5,00) aplicado';
+      // Botão
+      var label='Ir para o pagamento';
+      if(!st.cfg) label='Carregando…'; else if(!st.cfg.salesOpen) label='Inscrições encerradas'; else if(st.busy) label='Processando…'; else if(c.free) label='Confirmar inscrição';
+      else label=st.qty>1?'Pagar '+st.qty+' ingressos · '+brl(c.total):'Ir para o pagamento · '+brl(c.total);
+      ui.submit.querySelector('.btn-t').textContent=label;
+      ui.submit.disabled=!st.cfg||!st.cfg.salesOpen||st.busy;
+      ui.submit.classList.toggle('loading',st.busy);
+      ui.couponBtn.disabled=!st.cfg||!st.cfg.salesOpen||(!st.coupon&&!f.coupon.value.trim());
+    }
+
+    /* ── Mensagens ── */
+    function alertMsg(msg,kind){ ui.alert.hidden=!msg; ui.alert.textContent=msg||''; ui.alert.className='ck-alert'+(kind?' '+kind:''); }
+    function fieldErr(input,msg){
+      if(!input) return; var holder=input.closest('.ck-col')||input.parentNode, old=holder.querySelector('.ck-err[data-for="'+input.id+'"]');
+      if(old) old.remove();
+      if(msg){ input.setAttribute('aria-invalid','true'); var s=document.createElement('small'); s.className='ck-err'; s.setAttribute('data-for',input.id); s.id=input.id+'-err'; s.textContent=msg; input.insertAdjacentElement('afterend',s); input.setAttribute('aria-errormessage',s.id); }
+      else { input.removeAttribute('aria-invalid'); input.removeAttribute('aria-errormessage'); }
+    }
+    function validate(){
+      var errs=[];
+      var checks=[[f.name,f.name.value.trim().length>=3&&/\s/.test(f.name.value.trim()),'Informe seu nome completo.'],
+        [f.email,validEmail(f.email.value),'Informe um e-mail válido.'],
+        [f.cpf,validCpf(f.cpf.value),'Informe um CPF válido com 11 dígitos.'],
+        [f.phone,validPhone(f.phone.value),'Informe um WhatsApp válido com DDD.']];
+      checks.forEach(function(ch){ fieldErr(ch[0],ch[1]?'':ch[2]); if(!ch[1]) errs.push(ch[0]); });
+      if(errs.length){ errs[0].focus(); }
+      return !errs.length;
+    }
+
+    /* ── Máscaras e CPF ao vivo ── */
+    f.cpf.addEventListener('input',function(){ var p=f.cpf.selectionStart===f.cpf.value.length; f.cpf.value=fmtCpf(f.cpf.value); if(p) f.cpf.setSelectionRange(f.cpf.value.length,f.cpf.value.length);
+      var d=digits(f.cpf.value); if(d.length===11){ var ok=validCpf(d); ui.cpfHint.textContent=ok?'CPF válido.':'CPF inválido. Confira os números.'; ui.cpfHint.className='ck-hint '+(ok?'ok':'err'); if(ok) fieldErr(f.cpf,''); }
+      else { ui.cpfHint.textContent='Necessário para emitir a cobrança.'; ui.cpfHint.className='ck-hint'; } });
+    f.phone.addEventListener('input',function(){ var p=f.phone.selectionStart===f.phone.value.length; f.phone.value=fmtPhone(f.phone.value); if(p) f.phone.setSelectionRange(f.phone.value.length,f.phone.value.length); });
+    [f.name,f.email,f.phone].forEach(function(i){ i.addEventListener('blur',function(){ if(i.getAttribute('aria-invalid')==='true') validate(); }); });
+    /* aviso de erro some assim que a pessoa volta a editar */
+    form.addEventListener('input',function(e){ if(!ui.alert.hidden&&!ui.alert.classList.contains('info')) alertMsg(''); var t=e.target; if(t&&t.getAttribute&&t.getAttribute('aria-invalid')==='true'&&t!==f.cpf) fieldErr(t,''); });
+
+    /* ── Pagamento ── */
+    form.querySelectorAll('input[name="paymentMethod"]').forEach(function(r){ r.addEventListener('change',function(){ if(r.checked){ st.method=r.value; if(st.method==='PIX') st.inst=1; render(); leadSoon(); } }); });
+    f.inst.addEventListener('change',function(){ st.inst=parseInt(f.inst.value,10)||1; render(); });
+
+    /* ── Quantidade (stepper do card de preço) ── */
+    document.addEventListener('gmlp:qty',function(e){ st.qty=Math.max(1,(e.detail&&e.detail.qty)||readQty()); render(); });
+
+    /* ── Cupom (um por pedido) ── */
+    function applyCoupon(code,auto){
+      code=String(code||'').trim().toUpperCase();
+      if(!code||!st.cfg) return;
+      if(!/^[A-Z0-9_-]{1,50}$/.test(code)){ if(!auto) setCouponMsg('Informe apenas um cupom de desconto válido.','err'); return; }
+      ui.couponBtn.disabled=true; setCouponMsg('Validando cupom…','');
+      api(base,'/coupon',{method:'POST',body:{code:code}}).then(function(r){
+        if(r.valid){ st.coupon=r.coupon; f.coupon.value=r.coupon.code; f.coupon.disabled=true; ui.couponBtn.textContent='Remover'; ui.couponBtn.classList.add('rm');
+          setCouponMsg((auto?'Cupom aplicado automaticamente: ':'Cupom aplicado: ')+(r.coupon.discountType==='percentage'?r.coupon.discountValue+'% de desconto':brl(r.coupon.discountValue)+' de desconto')+' por ingresso.','ok'); leadSoon(); }
+        else { if(auto){ f.coupon.value=''; setCouponMsg('É permitido usar apenas um cupom por pedido.',''); } else setCouponMsg(r.message||'Cupom inválido.','err'); }
+      }).catch(function(e){ setCouponMsg(e.status===429?e.message:'Não foi possível validar o cupom agora.','err'); }).then(render);
+    }
+    function removeCoupon(){ st.coupon=null; f.coupon.disabled=false; f.coupon.value=''; ui.couponBtn.textContent='Aplicar'; ui.couponBtn.classList.remove('rm'); setCouponMsg('É permitido usar apenas um cupom por pedido.',''); render(); f.coupon.focus(); }
+    function setCouponMsg(t,k){ ui.couponMsg.textContent=t; ui.couponMsg.className='ck-hint'+(k?' '+k:''); }
+    ui.couponBtn.addEventListener('click',function(){ if(st.coupon) removeCoupon(); else applyCoupon(f.coupon.value,false); });
+    f.coupon.addEventListener('input',function(){ f.coupon.value=f.coupon.value.toUpperCase(); render(); });
+    f.coupon.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); if(!st.coupon) applyCoupon(f.coupon.value,false); } });
+
+    /* ── Captura do lead (3 s depois da última alteração, como no Fórum) ── */
+    var leadTimer=null, lastLead='';
+    function leadSoon(){
+      clearTimeout(leadTimer);
+      if(!validEmail(f.email.value)) return;
+      leadTimer=setTimeout(function(){
+        var u=utms(), body={email:f.email.value.trim().toLowerCase(),name:f.name.value.trim(),phone:digits(f.phone.value),company:f.company.value.trim(),role:f.role.value.trim(),revenue:f.revenue.value,
+          quantity:st.qty,paymentMethod:st.method,couponCode:st.coupon?st.coupon.code:'',utmSource:u.utmSource,utmMedium:u.utmMedium,utmCampaign:u.utmCampaign};
+        var sig=JSON.stringify(body); if(sig===lastLead) return; lastLead=sig;
+        api(base,'/lead',{method:'POST',body:body}).catch(function(){});
+      },3000);
+    }
+    [f.name,f.email,f.phone,f.company,f.role].forEach(function(i){ i.addEventListener('input',leadSoon); });
+    f.revenue.addEventListener('change',leadSoon);
+
+    /* ── Eventos de conversão (dataLayer → GTM → Meta Pixel/GA4) ── */
+    function itemData(c){ return {content_name:st.cfg?st.cfg.ticketLabel:'Ingresso',content_category:'Ingresso',content_ids:['INGRESSO_BLINDAR_2027'],content_type:'product',value:c.total/100,currency:'BRL',num_items:c.qty}; }
+    form.addEventListener('focusin',function(){ if(st.started||!st.cfg) return; st.started=true; push('initiate_checkout',itemData(calc())); });
+    if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ io.disconnect(); push('view_content',{content_name:'Como Blindar sua Empresa em 2027 - Checkout',content_category:'Ingresso',content_ids:['INGRESSO_BLINDAR_2027'],content_type:'product'}); } }); },{threshold:.25}); io.observe(form); }
+
+    /* ── Envio ── */
+    form.addEventListener('submit',function(e){
+      e.preventDefault(); alertMsg('');
+      if(st.busy||!st.cfg||!st.cfg.salesOpen) return;
+      if(!validate()){ alertMsg('Revise os campos destacados.'); return; }
+      var c=calc(), u=utms();
+      push('add_payment_info',Object.assign(itemData(c),{has_coupon:!!st.coupon,coupon_code:st.coupon?st.coupon.code:'',payment_method:c.free?'COURTESY':st.method,installments:st.method==='PIX'?1:st.inst}));
+      st.busy=true; render(); clearTimeout(leadTimer);
+      api(base,'/checkout',{method:'POST',body:{
+        name:f.name.value.trim(),email:f.email.value.trim().toLowerCase(),cpf:digits(f.cpf.value),phone:digits(f.phone.value),company:f.company.value.trim(),role:f.role.value.trim(),revenue:f.revenue.value,
+        quantity:st.qty,couponCode:st.coupon?st.coupon.code:'',paymentMethod:st.method,installments:st.method==='PIX'?1:st.inst,
+        returnUrl:window.location.origin+window.location.pathname,utmSource:u.utmSource,utmMedium:u.utmMedium,utmCampaign:u.utmCampaign}})
+      .then(function(r){
+        store('gmck_last_status',r.statusUrl||'');
+        alertMsg(r.free?'Inscrição confirmada! Carregando seus ingressos…':'Redirecionando para o pagamento seguro…','info');
+        window.location.assign(r.checkoutUrl);
+      }).catch(function(err){
+        st.busy=false; render();
+        var map={name:f.name,email:f.email,cpf:f.cpf,phone:f.phone,couponCode:f.coupon,quantity:null,installments:f.inst};
+        if(err.field&&map[err.field]){ fieldErr(map[err.field],err.message); map[err.field].focus(); }
+        if(err.field==='couponCode'&&st.coupon){ removeCoupon(); }
+        alertMsg(err.status===429?err.message:(err.message&&err.status&&err.status<500?err.message:'Não foi possível iniciar o pagamento. Revise seus dados e tente novamente.'));
+        if(err.status===409) loadConfig();
+      });
+    });
+
+    /* ── Configuração vinda do servidor (preço, limites, vendas abertas) ── */
+    function loadConfig(){
+      return api(base,'/config').then(function(cfg){
+        st.cfg=cfg;
+        if(window.gmlpQty&&window.gmlpQty.limits) window.gmlpQty.limits(cfg.priceCents/100,cfg.maxPerOrder);
+        st.qty=Math.min(readQty(),cfg.maxPerOrder);
+        document.querySelectorAll('.gmlp .price .v').forEach(function(v){ v.textContent=brl(cfg.priceCents); });
+        if(!cfg.salesOpen){
+          ui.closed.hidden=false;
+          ui.closed.textContent=cfg.closedReason==='sold_out'?'Ingressos esgotados. Obrigado pelo interesse!':cfg.closedReason==='ended'?'As inscrições para esta edição foram encerradas.':'As inscrições estão fechadas no momento.';
+          ui.fields.forEach(function(fs){ fs.disabled=true; });
+        } else {
+          ui.closed.hidden=true; ui.fields.forEach(function(fs){ fs.disabled=false; });
+          if(cfg.remaining!==null&&cfg.remaining<=20){ alertMsg('Restam apenas '+cfg.remaining+' vagas.','info'); }
+        }
+        render();
+        var pre=(qs().get('coupon')||qs().get('cupom')||'').trim().toUpperCase();
+        if(pre&&!st.coupon&&cfg.salesOpen&&/^[A-Z0-9_-]{3,50}$/.test(pre)){ f.coupon.value=pre; applyCoupon(pre,true); }
+      }).catch(function(){
+        st.cfg=null; render();
+        alertMsg('Não foi possível carregar o checkout. Atualize a página ou tente novamente em instantes.');
+        ui.submit.querySelector('.btn-t').textContent='Indisponível no momento';
+      });
+    }
+
+    /* ── Volta do pagamento: ?pedido=CODIGO&t=TOKEN ── */
+    function statusMode(code,token){
+      form.hidden=true; statusEl.hidden=false;
+      var started=Date.now(), timer=null;
+      var ico={wait:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 9 9"/></svg>',
+        ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+        no:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5h.01"/></svg>'};
+      var again=window.location.origin+window.location.pathname+'#ingresso';
+      function paint(html){ statusEl.innerHTML=html; }
+      function check(){
+        api(base,'/order',{query:{code:code,t:token}}).then(function(o){
+          if(o.status==='paid'){
+            var key='gmck_purchase_'+o.orderCode; if(!store(key)){ store(key,'1'); push('purchase',{content_name:'Ingresso individual',content_category:'Ingresso',content_ids:['INGRESSO_BLINDAR_2027'],content_type:'product',value:o.totalCents/100,currency:'BRL',num_items:o.quantity,order_id:o.orderCode}); }
+            var t=(o.tickets||[]).map(function(x,i){ return '<li><span>Ingresso '+(i+1)+'</span><code>'+esc(x.ticketCode)+'</code></li>'; }).join('');
+            paint('<div class="ck-ic ok">'+ico.ok+'</div><h3>Inscrição confirmada!</h3>'
+              +'<p>Parabéns, '+esc(o.buyerFirstName)+'! Sua vaga em <strong>'+esc(o.event.name)+'</strong> está garantida.</p>'
+              +'<p class="ck-meta">'+esc(o.event.location)+' · '+esc(o.event.dateLabel)+'</p>'
+              +(t?'<ul class="ck-tickets">'+t+'</ul>':'')
+              +'<p class="ck-meta">Enviamos a confirmação para <strong>'+esc(o.buyerEmail)+'</strong>. Pedido '+esc(o.orderCode)+'.</p>'
+              +'<div class="ck-actions">'+(o.event.calendarUrl?'<a class="btn" href="'+esc(o.event.calendarUrl)+'" target="_blank" rel="noopener"><span class="btn-t">Adicionar à agenda</span></a>':'')
+              +'<a class="tlink" href="'+esc(again)+'" data-ck-new>Comprar mais ingressos</a></div>');
+            return;
+          }
+          if(o.status==='pending'){
+            var late=Date.now()-started>15*60*1000;
+            paint('<div class="ck-ic spin">'+ico.wait+'</div><h3>'+(late?'Ainda aguardando o pagamento':'Confirmando seu pagamento…')+'</h3>'
+              +'<p>'+(o.paymentMethod==='PIX'?'Assim que o PIX cair, esta tela atualiza sozinha. Costuma levar poucos segundos.':'Assim que o Asaas confirmar, esta tela atualiza sozinha.')+'</p>'
+              +'<p class="ck-meta">Pedido '+esc(o.orderCode)+' · '+o.quantity+' ingresso(s) · '+brl(o.totalCents)+'</p>'
+              +'<div class="ck-actions">'+(o.invoiceUrl?'<a class="btn" href="'+esc(o.invoiceUrl)+'"><span class="btn-t">Voltar para o pagamento</span></a>':'')+'<a class="tlink" href="'+esc(again)+'" data-ck-new>Fazer um novo pedido</a></div>');
+            if(!late) timer=setTimeout(check,4000);
+            return;
+          }
+          var msg=o.status==='refunded'?'Este pedido foi estornado.':'Este pedido foi cancelado.';
+          paint('<div class="ck-ic">'+ico.no+'</div><h3>'+msg+'</h3><p>Se ainda quiser participar, faça uma nova inscrição.</p><div class="ck-actions"><a class="btn" href="'+esc(again)+'" data-ck-new><span class="btn-t">Fazer nova inscrição</span></a></div>');
+        }).catch(function(e){
+          if(e.status===404){ paint('<div class="ck-ic">'+ico.no+'</div><h3>Pedido não encontrado</h3><p>Confira o link recebido ou faça uma nova inscrição.</p><div class="ck-actions"><a class="btn" href="'+esc(again)+'" data-ck-new><span class="btn-t">Fazer inscrição</span></a></div>'); return; }
+          timer=setTimeout(check,6000);
+        });
+      }
+      paint('<div class="ck-ic spin">'+ico.wait+'</div><h3>Verificando seu pedido…</h3><p class="ck-meta">Pedido '+esc(code)+'</p>');
+      statusEl.addEventListener('click',function(e){ var a=e.target.closest('[data-ck-new]'); if(!a) return; e.preventDefault(); clearTimeout(timer); history.replaceState(null,'',again); statusEl.hidden=true; form.hidden=false; statusEl.innerHTML=''; loadConfig(); form.scrollIntoView({behavior:'smooth',block:'start'}); });
+      check();
+      setTimeout(function(){ var s=document.getElementById('ingresso'); if(s) s.scrollIntoView({block:'start'}); statusEl.focus({preventScroll:true}); },150);
+    }
+
+    var p=qs(), code=(p.get('pedido')||'').toUpperCase(), token=p.get('t')||'';
+    st.qty=readQty(); render();
+    if(code&&token&&statusEl){ statusMode(code,token); }
+    else { loadConfig(); }
+  }
+
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',init); } else { init(); }
+  if(window.jQuery){ jQuery(window).on('elementor/frontend/init',function(){ if(window.elementorFrontend&&elementorFrontend.hooks){ elementorFrontend.hooks.addAction('frontend/element_ready/html.default',init); } }); }
 })();
 </script>
 </body>
