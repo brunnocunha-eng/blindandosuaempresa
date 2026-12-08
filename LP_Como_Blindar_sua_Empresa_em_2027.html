@@ -551,6 +551,24 @@ body:has(.gmlp){background:#1B0000}
 @keyframes ck-spin{to{transform:rotate(360deg)}}
 @media (max-width:560px){.gmlp .ck-row,.gmlp .ck-pay{grid-template-columns:1fr}.gmlp .ck-status{padding:26px}.gmlp .ck-sum-v b{font-size:24px}}
 @media (prefers-reduced-motion:reduce){.gmlp .ck-status .ck-ic.spin svg,.gmlp form.ck .btn.loading .btn-i{animation:none!important}}
+/* Lâmina · Quem conduz com fundo branco */
+.gmlp .s-quem{background:#FFFFFF;color:#4A3034}
+.gmlp .s-quem::before{display:none}
+.gmlp .s-quem .h2{color:#1B0000}
+.gmlp .s-quem .h2 .hl{background:linear-gradient(180deg,#C99555 0%,#A8722F 55%,#7A4E1C 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gmlp .s-quem p{color:#4A3034}
+.gmlp .s-quem p.strong{color:#1B0000}
+.gmlp .s-quem .photo{border-color:rgba(168,114,47,.55);box-shadow:0 30px 70px rgba(80,0,10,.28),0 6px 18px rgba(80,0,10,.12)}
+.gmlp .s-quem .books span{color:#1B0000;border-color:rgba(168,114,47,.5);background:rgba(214,157,79,.12)}
+.gmlp .s-quem .counter{border-color:rgba(214,157,79,.35);background:linear-gradient(180deg,#3E0007 0%,#1C0002 100%);box-shadow:0 24px 50px rgba(80,0,10,.22),0 4px 14px rgba(80,0,10,.1)}
+/* Correção mobile: colunas do grid não podem passar da largura da tela */
+.gmlp .split>*{min-width:0}
+.gmlp .counters{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:560px){.gmlp .counter{padding:18px 16px}.gmlp .counter .k{font-size:11.5px;letter-spacing:.08em}}
+@media (max-width:380px){.gmlp .counters{grid-template-columns:1fr}}
+/* Contadores: o número se ajusta à largura do card e nunca é cortado */
+.gmlp .counter .v{white-space:nowrap;padding-right:.12em}
+@supports (width:1cqw){.gmlp .counter{container-type:inline-size}.gmlp .counter .v{font-size:min(64px,22cqw)}}
 </style>
 </head>
 <body>
@@ -772,20 +790,7 @@ body:has(.gmlp){background:#1B0000}
 </div>
 <div class="gmlp">
 <section class="s-info" id="detalhes">
-<div class="wrap split" style="align-items:start">
-<div>
-
-<h2 class="h2">O evento <span class="hl">em resumo</span></h2>
-<dl class="spec">
-<div><dt>Evento</dt><dd>Como blindar sua empresa em 2027</dd></div>
-<div><dt>Edição</dt><dd>Teresina</dd></div>
-<div><dt>Formato</dt><dd>Treinamento presencial · uma manhã inteira</dd></div>
-<div><dt>Onde</dt><dd>Teresina · [LOCAL]</dd></div>
-<div><dt>Quando</dt><dd>[DATA] · manhã · [HORÁRIO]</dd></div>
-<div><dt>Ingresso</dt><dd>R$ 197,00 por pessoa</dd></div>
-<div><dt>Para quem</dt><dd>Donos, sócios e líderes de empresas que faturam de R$ 6 milhões a R$ 30 milhões por ano</dd></div>
-</dl>
-</div>
+<div class="wrap" style="max-width:900px">
 <div id="faq">
 
 <h2 class="h2">Perguntas <span class="hl">frequentes</span></h2>
