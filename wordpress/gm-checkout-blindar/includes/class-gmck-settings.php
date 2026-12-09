@@ -23,10 +23,10 @@ final class GMCK_Settings {
 			// Evento
 			'event_name'         => 'Como blindar sua empresa em 2027 · Edição Teresina',
 			'ticket_label'       => 'Ingresso individual',
-			'event_location'     => 'Teresina · [LOCAL]',
-			'event_date_label'   => '[DATA] · manhã · [HORÁRIO]',
-			'event_start'        => '', // 2027-01-20T08:00 (horário de Brasília), usado no "Adicionar à agenda"
-			'event_end'          => '',
+			'event_location'     => 'Teresina · Corporate Terezina',
+			'event_date_label'   => '18 de março de 2027 · manhã · 8h às 12h',
+			'event_start'        => '2027-03-18T08:00', // formato 2027-03-18T08:00 (horário de Brasília), usado no "Adicionar à agenda"
+			'event_end'          => '2027-03-18T12:00',
 			// Vendas
 			'price_cents'        => 19700,
 			'capacity'           => 0,  // 0 = sem limite
